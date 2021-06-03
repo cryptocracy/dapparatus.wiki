@@ -1,3 +1,9 @@
+### What is Dapparatus?
+In short, Dapparatus is the [Node-RED](https://nodered.org) dashboard & editor, contained by [Electron](https://electronjs.org), that comes with working [Stacks](https://stacks.co) integration examples.
+
+
+***
+
 ### What is [Node-Red](https://nodered.org)?
 In short, Node-Red is Low-code programming for event-driven applications.
 
@@ -40,7 +46,3 @@ In short, NFT's enable content creators to mint a provable media type (on Stacks
 A Fungible Token (FT) is a type of smart contract, that follows a specific "sip" standard for its operational needs.
 
 In short, FT's enable users to mint _custom tokens_ (on Stacks), that adhere to the logic of said smart contract.  
-
-
-
-
