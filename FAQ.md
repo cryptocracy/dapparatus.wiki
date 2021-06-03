@@ -1,23 +1,23 @@
 ### What is Dapparatus?
-In short, Dapparatus is the [Node-RED](https://nodered.org) dashboard & editor, contained by [Electron](https://electronjs.org), that comes with working [Stacks](https://stacks.co) integration examples.
+Dapparatus is the [Node-RED](https://nodered.org) dashboard & editor, contained by [Electron](https://electronjs.org), that comes with working [Stacks](https://stacks.co) integration examples.
 
 
 ***
 
 ### What is [Node-Red](https://nodered.org)?
-In short, Node-Red is Low-code programming for event-driven applications.
+Node-Red is Low-code programming for event-driven applications.
 
 ***
 ### What is [Electron](https://electronjs.org)?
-In short, Electron enables you to build cross-platform desktop apps with JavaScript, HTML, & CSS.
+Electron enables you to build cross-platform desktop apps with JavaScript, HTML, & CSS.
 
 ***
 ### What is [Bitcoin](https://bitcoin.org/en/bitcoin-paper)?
-In short, Bitcoin is a Peer-to-Peer Electronic Cash System.
+Bitcoin is a Peer-to-Peer Electronic Cash System.
 
 ***
 ### What is [Stacks](https://stacks.co)?
-In short, Stacks is a better internet, built on Bitcoin.
+Stacks is a better internet, built on Bitcoin.
 
 ***
 ### What is STX?
@@ -33,7 +33,7 @@ A safe and predictable language for smart contracts.
 
 ***
 ### What is a Clarity Smart Contract?
-A ****Clarity Smart Contract**** is a smart contract deployed to the Stacks blockchain, and thus by extension deployed to the Bitcoin Blockchain.
+A Clarity Smart Contract is a smart contract deployed to the Stacks blockchain, and thus by extension deployed to the Bitcoin Blockchain.
 
 ***
 ### What is a NFT?
