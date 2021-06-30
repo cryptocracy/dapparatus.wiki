@@ -62,3 +62,5 @@ In short, FT's enable users to mint _custom tokens_ (on Stacks), that adhere to 
 11) while on the Editor window, navigate to the top right hamburger menu icon, click and goto Import.
 12) Select the a File to Import, the file to select is the `dapparatus_beta.json`
 13) Once Imported you should be ready start to #buidl
+
+If you have feature requests or bugs to report, feel free open a issue on the repo (or ask in discord)
