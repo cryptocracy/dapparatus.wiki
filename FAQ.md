@@ -46,3 +46,19 @@ In short, NFT's enable content creators to mint a provable media type (on Stacks
 A Fungible Token (FT) is a type of smart contract, that follows a specific "sip" standard for its operational needs.
 
 In short, FT's enable users to mint _custom tokens_ (on Stacks), that adhere to the logic of said smart contract.  
+
+***
+### I'm on Windows, How do I start to use Dapparatus?
+1) make sure you have: https://nodejs.org/en/  (download & install the windows LTS version)
+2) get gitbash setup: https://git-scm.com/downloads (download and install the windows version)
+3) launch gitbash terminal and type in the following one at a time, let each one complete its thing:
+4) `git clone https://github.com/cryptocracy/dapparatus.git`
+5) `cd dapparatus`
+6) `npm i -g yarn`
+7) `yarn`
+8) `yarn start`
+9) Next, you should see simple Dashboard window with steps 1, 2, & 3, explaining the Import process.
+10) press `CTRL + E` on your keyboard while that window is selected to open the Editor window.
+11) while on the Editor window, navigate to the top right hamburger menu icon, click and goto Import.
+12) Select the a File to Import, the file to select is the `dapparatus_beta.json`
+13) Once Imported you should be ready start to #buidl
