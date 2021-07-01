@@ -37,13 +37,13 @@ A Clarity Smart Contract is a smart contract deployed to the Stacks blockchain, 
 
 ***
 ### What is a NFT?
-A Non-Fungible Token (NFT) is a type of smart contract, that follows a specific "sip" standard for its operational needs.
+A Non-Fungible Token (NFT) is a type of smart contract, that follows the [SIP-009 Standard](https://github.com/stacksgov/sips/blob/main/sips/sip-009/sip-009-nft-standard.md).
 
-In short, NFT's enable content creators to mint a provable media type (on Stacks), to capitalize upon.
+In short, NFT's enable content creators to mint content that is provable in origin and ownership (on Stacks), enabling new forms of monetization.
 
 ***
 ### What is a Fungible Token?
-A Fungible Token (FT) is a type of smart contract, that follows a specific "sip" standard for its operational needs.
+A Fungible Token (FT) is a type of smart contract, that follows the [SIP-010 Standard](https://github.com/stacksgov/sips/blob/hstove-feat/sip-10-ft/sips/sip-010/sip-010-fungible-token-standard.md) (still in the process of being ratified).
 
 In short, FT's enable users to mint _custom tokens_ (on Stacks), that adhere to the logic of said smart contract.  
 
